@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a9a39975ef91e64894c2d4549cf9be8, type: 3}
+  m_Name: Rifle
+  m_EditorClassIdentifier: 
+  ID: 7
+  itemType: 2
+  icon: {fileID: -743234212, guid: 0c81cb143a0210345aa11d98503db762, type: 3}
+  itemName: Rifle
+  description: Self Defence
+  isStackable: 0
+  maxStack: 1
+  damage: 20
+  range: 200
+  magSize: 30
+  bulletData: {fileID: 11400000, guid: 046bd45f2a1e9964a9dfaf033d041c73, type: 2}
+  fireRate: 0.1
+  zoomFOV: 45
+  horizontalRecoil: 1.75
+  minVerticalRecoil: 1.5
+  maxVerticalRecoil: 3
+  hipSpread: 0.04
+  aimSpread: 0
+  shotgunFire: 0
+  pelletsPerShot: 8
+  shootSound: {fileID: 8300000, guid: 14f4056257ce7a14dafe3d1a5c45c5e3, type: 3}
+  reloadSound: {fileID: 8300000, guid: d118d937f5677ac4c8bd77d131f85ed5, type: 3}
+  takoutsound: {fileID: 0}
+  emptySound: {fileID: 0}
+  healthChange: 10
+  hungerChange: 10
+  thirstChange: 10
+  ghost: {fileID: 0}

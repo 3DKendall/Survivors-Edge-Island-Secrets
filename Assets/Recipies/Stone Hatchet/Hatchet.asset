@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f494930c806a27f4ea1ae098080dc295, type: 3}
+  m_Name: Hatchet
+  m_EditorClassIdentifier: 
+  icon: {fileID: 722749241, guid: 6bace022a050e414db782efcabeeae43, type: 3}
+  recipieName: Hatchet
+  requrirements:
+  - {fileID: 11400000, guid: 8e48492bdf954b742b4503a60e9d5b91, type: 2}
+  - {fileID: 11400000, guid: e5360c92030e55146ac58b527a47b10c, type: 2}
+  craftingTime: 5
+  outcome: {fileID: 11400000, guid: fe7bcc2f6f2beaf498f7377d5de9c728, type: 2}
+  outcomeAmount: 1

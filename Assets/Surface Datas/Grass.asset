@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bb7fb52c2f90994d8333643d4031568, type: 3}
+  m_Name: Grass
+  m_EditorClassIdentifier: 
+  footsteps:
+  - {fileID: 8300000, guid: f85810e7775771544b9ac880815741f0, type: 3}
+  - {fileID: 8300000, guid: b9f6027bce783e9489eda431bb355baf, type: 3}
+  - {fileID: 8300000, guid: c23b04ffa0b5318448e53861dbbbbbbd, type: 3}
